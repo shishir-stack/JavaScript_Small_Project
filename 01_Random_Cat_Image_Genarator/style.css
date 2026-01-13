@@ -1,0 +1,31 @@
+body{
+    background: rgb(17,17,17);
+}
+
+.header-content{
+    text-align: center;
+}
+
+.btn{
+    background: transparent;
+    border: none;
+    background-color: rgb(216,34,74);
+    color: white;
+    padding: 10 px 20px;
+    cursor: pointer;
+}
+
+.cats{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.ramdom_cats{
+    width: 40%;
+}
+.img{
+    max-width: 70px;
+    height: 30rem;
+}
